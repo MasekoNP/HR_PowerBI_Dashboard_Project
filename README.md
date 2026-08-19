@@ -23,11 +23,7 @@ The underlying dataset (`HR_Analytics-4`) consists of **38 columns and 1,000+ ro
 1. **Header Promotion & Type Standardisation:** Promoted initial raw headers and updated data types for numeric and text fields (`Changed Type`, `Changed Type1`).
 2. **Data Cleansing:** Executed `Removed Top Rows`, `Removed Duplicates`, and `Filtered Rows` to clean raw entries. Standardized categorical values using `Replaced Value`.
 3. **Custom Conditional Column (`AttritionCount`):**
-   Created a binary numeric metric using Power Query M code to streamline downstream measure calculations and visual aggregations:
-   ```m
-   = Table.AddColumn(#"Changed Type1", "AttritionCount", each if [Attrition] = "Yes" then 1 else 0)
-   ```
-
+   Created a binary numeric metric using Power Query M code to streamline downstream measure calculations and visual aggregations.
 ---
 
 ## 📈 Key Insights & Findings
